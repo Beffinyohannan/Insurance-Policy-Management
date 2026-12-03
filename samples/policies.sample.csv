@@ -1,0 +1,3 @@
+policyNumber,policyStartDate,policyEndDate,email,firstName,phone,state,zipCode,gender,userType,agentName,accountName,category_name,company_name
+POL-1001,2027-01-01,2028-01-01,jane@example.com,Jane,555-0100,Kerala,682001,female,primary,Agent A,Account A,Health,Acme
+POL-1002,2027-02-01,2028-02-01,john@example.com,John,555-0101,Karnataka,560001,male,primary,Agent B,Account B,Auto,Zenith

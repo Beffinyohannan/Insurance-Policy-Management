@@ -1,0 +1,41 @@
+{
+  "name": "insurance-policy-management",
+  "version": "1.0.0",
+  "description": "Insurance Policy Management REST API",
+  "main": "src/server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18.11.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "cpu-monitor": "node src/monitors/cpu.monitor.js",
+    "scheduler": "node src/scheduler/message.scheduler.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 delete insurance-policy-api insurance-policy-cpu-monitor insurance-policy-message-scheduler",
+    "pm2:reload": "pm2 reload ecosystem.config.js",
+    "pm2:status": "pm2 status",
+    "pm2:logs": "pm2 logs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "insurance",
+    "policy",
+    "express",
+    "mongodb",
+    "mongoose"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.13.2",
+    "multer": "^2.5.0",
+    "winston": "^3.17.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
